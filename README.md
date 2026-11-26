@@ -6,7 +6,7 @@ I am a passionate **product creator and builder** leveraging modern AI workflows
 
 ### 🚀 Featured Projects
 
-#### ♟️ [ChessPath](https://github.com/Obihang/ChessPath)
+#### ♟️ [ChessPath](https://github.com/Obihang/ChessPath) — [Live Demo](https://obihang.github.io/ChessPath/)
 > **Free Offline Chess Academy & AI Coach**
 > 
 > A personalized, completely free chess learning progressive web app (PWA) and Android application.
